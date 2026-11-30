@@ -16,10 +16,15 @@
 
 html{
   scroll-behavior:smooth;
+  /* clip masque les débordements sans créer un second conteneur de scroll */
+  overflow-x:clip;
 }
 
 body{
   margin:0;
+  width:100%;
+  max-width:100%;
+  overflow-x:clip;
   background:var(--ink);
   color:var(--paper);
   font-family:Arial,sans-serif;
@@ -139,6 +144,7 @@ body::before {
              repeating-linear-gradient(0deg,#fff0 0 63px,#ffffff0c 64px);
   padding-top:68px;
   position: relative;
+  overflow:hidden;
 }
 
 .hero-grid{
@@ -146,6 +152,15 @@ body::before {
   display:grid;
   grid-template-columns:1.08fr .92fr;
   align-items:center;
+}
+
+/* Les éléments décoratifs animés ne doivent jamais élargir la page. */
+.hero-grid > *,
+.signal-grid > *,
+.project-atlas > *,
+.site main,
+.site > footer{
+  min-width:0;
 }
 
 .kicker{

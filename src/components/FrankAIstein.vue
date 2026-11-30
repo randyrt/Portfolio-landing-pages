@@ -9,6 +9,7 @@ const showTooltip = ref(true)
 const messages = ref([])
 const welcomePending = ref(false)
 const chatBody = ref(null)
+const widgetElement = ref(null)
 const tooltip = ref('')
 const tooltipMessages = computed(() => language.value === 'en' ? [
   'Need some info? I’m FrankAIstein 🤖',
@@ -158,7 +159,18 @@ function startDrag(event) {
 function drag(event) {
   if (!isDragging.value) return
   hasDragged.value = true
-  botPosition.value = { x: clamp(event.clientX - dragOffset.value.x, 8, window.innerWidth - 78), y: clamp(event.clientY - dragOffset.value.y, 8, window.innerHeight - 78) }
+  const rect = widgetElement.value?.getBoundingClientRect()
+  const maxX = Math.max(8, window.innerWidth - (rect?.width || 78) - 8)
+  const maxY = Math.max(8, window.innerHeight - (rect?.height || 78) - 8)
+  botPosition.value = { x: clamp(event.clientX - dragOffset.value.x, 8, maxX), y: clamp(event.clientY - dragOffset.value.y, 8, maxY) }
+}
+function keepPositionInViewport() {
+  if (!botPosition.value || !widgetElement.value) return
+  const rect = widgetElement.value.getBoundingClientRect()
+  botPosition.value = {
+    x: clamp(botPosition.value.x, 8, Math.max(8, window.innerWidth - rect.width - 8)),
+    y: clamp(botPosition.value.y, 8, Math.max(8, window.innerHeight - rect.height - 8)),
+  }
 }
 function stopDrag() {
   isDragging.value = false
@@ -189,7 +201,9 @@ onMounted(() => {
   const welcomeAlreadyStreamed = localStorage.getItem('frankairstein_welcome_streamed') === 'true'
   welcomePending.value = !welcomeAlreadyStreamed && (welcomeIndex >= 0 || !messages.value.length)
   if (!welcomeAlreadyStreamed && welcomeIndex >= 0) messages.value.splice(welcomeIndex, 1)
-  try { const saved = JSON.parse(localStorage.getItem('frankairstein_position') || 'null'); if (saved?.x >= 0 && saved?.y >= 0) botPosition.value = saved } catch { /* position par défaut */ }
+   try { const saved = JSON.parse(localStorage.getItem('frankairstein_position') || 'null'); if (saved?.x >= 0 && saved?.y >= 0) botPosition.value = saved } catch { /* position par défaut */ }
+   nextTick(keepPositionInViewport)
+   window.addEventListener('resize', keepPositionInViewport)
    streamTooltip(tooltipMessages.value[0])
   tooltipHideTimeout = window.setTimeout(() => { showTooltip.value = false }, 7000)
   tooltipInterval = window.setInterval(() => {
@@ -203,12 +217,12 @@ onMounted(() => {
   }, 15000)
 })
 let tooltipInterval
-onUnmounted(() => { window.removeEventListener('pointermove', drag); window.removeEventListener('pointerup', stopDrag); window.clearInterval(tooltipInterval); window.clearTimeout(tooltipStreamTimeout); window.clearTimeout(tooltipHideTimeout) })
+onUnmounted(() => { window.removeEventListener('pointermove', drag); window.removeEventListener('pointerup', stopDrag); window.removeEventListener('resize', keepPositionInViewport); window.clearInterval(tooltipInterval); window.clearTimeout(tooltipStreamTimeout); window.clearTimeout(tooltipHideTimeout) })
 watch(open, value => { if (value) scrollBottom() })
 </script>
 
 <template>
-  <div class="frank-widget" :style="widgetStyle">
+   <div ref="widgetElement" class="frank-widget" :style="widgetStyle">
     <Transition name="frank-panel">
       <section v-if="open" class="frank-panel" aria-label="Conversation avec FrankAIstein">
          <header class="frank-header"><div class="frank-avatar small"><font-awesome-icon icon="bolt" class="frank-bolt"/><font-awesome-icon icon="robot" class="frank-robot"/><i></i></div><div><strong>FrankAIstein</strong><small>Assistant de Randy</small></div><button class="frank-clear-icon" @click="clearConversation" aria-label="Supprimer la discussion" title="Supprimer la discussion"><font-awesome-icon icon="trash-can" /></button><button class="frank-close" @click="toggle" aria-label="Fermer">×</button></header>
