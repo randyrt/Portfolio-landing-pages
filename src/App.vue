@@ -24,8 +24,8 @@ const primaryColor = ref(localStorage.getItem('portfolio-primary-color') || loca
 const lightMode = ref(localStorage.getItem('portfolio-light-mode') === 'true')
 const streamingText = ref('')
 const streamingPhrases = computed(() => language.value === 'en'
-  ? ['Randy Andriantsiory', 'Full-Stack Developer', 'DevOps Engineer', 'Application architecture']
-  : ['Randy Andriantsiory', 'Développeur Full-Stack', 'Ingénieur DevOps', 'Architecture applicative'])
+  ? ['Randy Andriantsiory', 'Full-Stack Developer', 'DevOps Engineer', 'Software Architect']
+  : ['Randy Andriantsiory', 'Développeur Full-Stack', 'Ingénieur DevOps', 'Architecte logiciel'])
 const techMarquee = [
   { name: 'PHP', image: '/images/tecnos/php.png' },
   { name: 'Python', image: '/images/tecnos/python.png' },

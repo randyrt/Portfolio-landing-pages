@@ -50,7 +50,7 @@ PROJETS DU PORTFOLIO :
 - E-LEARNING : plateforme SaaS de formation en ligne avec cours interactifs, quiz, certificats, paiements et analytics. React.js, Symfony et MySQL.
 - AFR-FAN : réseau social pour la diaspora africaine avec groupes, contenus culturels et paiements VISA/PayPal. Vue.js, Laravel, TailwindCSS et Redis.
 
-SERVICES : développement web et mobile sur mesure, architecture applicative, APIs et intégrations, DevOps et déploiement, Docker/Kubernetes/Terraform, CI/CD, audit et optimisation, maintenance, documentation fonctionnelle, conseil et accompagnement d'équipe.
+SERVICES : développement web et mobile sur mesure, Architecte logiciel, APIs et intégrations, DevOps et déploiement, Docker/Kubernetes/Terraform, CI/CD, audit et optimisation, maintenance, documentation fonctionnelle, conseil et accompagnement d'équipe.
 
 PARCOURS : Randy est développeur Senior Full-Stack chez MG Consulting ACT & IT depuis 2024, après des missions de développement Full-Stack freelance, de développement Backend chez PixelZ et des expériences frontend/backend précédentes. Il pratique l'optimisation SQL/Redis, Vue 3 Composition API, Laravel, Symfony, Docker, Kubernetes, Terraform et l'accompagnement de développeurs.
 
