@@ -653,7 +653,7 @@ body::before {
   border-top:2px solid #c084fc;
   grid-column:1 / -1;
   text-align:center;
-  padding:34px clamp(22px, 4vw, 58px) 38px;
+  padding:12px clamp(22px, 4vw, 58px) 14px;
   background:linear-gradient(145deg, #ffffff10, #ffffff03 58%, #c084fc0c);
 }
 
@@ -663,6 +663,11 @@ body::before {
 
 .skill-automation .skill-icon{
   color:#c084fc;
+  margin:10px 0 6px;
+}
+
+.skill-automation h3{
+  margin-bottom:6px;
 }
 
 .skill-automation > p{
@@ -677,7 +682,7 @@ body::before {
   justify-content:center;
   align-items:stretch;
   gap:8px;
-  margin:26px auto 0;
+  margin:8px auto 0;
   padding:0;
   list-style:none;
   color:#b9c3d5;
@@ -689,7 +694,7 @@ body::before {
 .skill-details li{
   flex:0 1 calc(33.333% - 8px);
   min-width:220px;
-  min-height:132px;
+  min-height:86px;
   padding:14px 12px;
   border:1px solid #ffffff18;
   border-radius:8px;
@@ -725,7 +730,7 @@ body::before {
 .skill-detail-title{
   font:600 14px var(--body-font);
   letter-spacing:.02em;
-  min-height:36px;
+  min-height:28px;
   width:100%;
   display:flex;
   align-items:center;
@@ -733,8 +738,8 @@ body::before {
 }
 
 .skill-details li > span:not(.skill-detail-title){
-  min-height:54px;
-  line-height:1.5;
+  min-height:45px;
+  line-height:1.4;
 }
 
 .skill-details .skill-detail-llm > span:not(.skill-detail-title){
