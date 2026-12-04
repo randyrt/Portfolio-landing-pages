@@ -648,3 +648,100 @@ body::before {
   color:#fff;
   transform: translateY(-2px);
 }.experience{display:grid;grid-template-columns:.7fr 1.3fr;gap:100px;margin-top:140px}.experience-title h3{font:500 clamp(40px,5vw,65px)/.85 Oswald;letter-spacing:-.06em;margin:18px 0}.timeline{border-top:1px solid #ffffff2c}.timeline-item{display:grid;grid-template-columns:20px 150px 1fr;gap:17px;position:relative;padding:25px 0;border-bottom:1px solid #ffffff1c}.timeline-dot{width:9px;height:9px;border:2px solid #ff705e;border-radius:50%;margin-top:5px;box-shadow:0 0 16px #ff5d47}.timeline-item time{font:10px 'DM Mono';color:#65dfb0}.timeline-item h4{font:22px Oswald;margin:0 0 8px}.timeline-item p{color:#9da7b8;line-height:1.5;margin:0;max-width:470px}
+
+.skill-automation{
+  border-top:2px solid #c084fc;
+  grid-column:1 / -1;
+  text-align:center;
+  padding:34px clamp(22px, 4vw, 58px) 38px;
+  background:linear-gradient(145deg, #ffffff10, #ffffff03 58%, #c084fc0c);
+}
+
+.skill-automation:after{
+  background:#c084fc;
+}
+
+.skill-automation .skill-icon{
+  color:#c084fc;
+}
+
+.skill-automation > p{
+  max-width:820px;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+.skill-details{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:stretch;
+  gap:8px;
+  margin:26px auto 0;
+  padding:0;
+  list-style:none;
+  color:#b9c3d5;
+  font-size:12px;
+  line-height:1.45;
+  max-width:1100px;
+}
+
+.skill-details li{
+  flex:0 1 calc(33.333% - 8px);
+  min-width:220px;
+  min-height:132px;
+  padding:14px 12px;
+  border:1px solid #ffffff18;
+  border-radius:8px;
+  background:#080d18aa;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  align-items:center;
+  justify-content:flex-start;
+  transition:transform .25s ease, border-color .25s ease, background .25s ease;
+}
+
+.skill-details li:hover{
+  transform:translateY(-3px);
+  border-color:#c084fc88;
+  background:#c084fc14;
+}
+
+@media (max-width:800px){
+  .skill-details{
+    gap:10px;
+  }
+
+  .skill-details li{
+    flex-basis:100%;
+  }
+}
+
+.skill-details b{
+  color:#f0e7ff;
+}
+
+.skill-detail-title{
+  font:600 14px var(--body-font);
+  letter-spacing:.02em;
+  min-height:36px;
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.skill-details li > span:not(.skill-detail-title){
+  min-height:54px;
+  line-height:1.5;
+}
+
+.skill-details .skill-detail-llm > span:not(.skill-detail-title){
+  min-height:36px;
+  font-size:13px;
+}
+
+.skill-details .skill-detail-llm > span:not(.skill-detail-title) > span{
+  display:block;
+}
