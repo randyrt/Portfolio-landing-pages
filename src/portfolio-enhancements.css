@@ -88,4 +88,18 @@
 .site:not(.light-mode) .whatsapp-card h3,
 .site:not(.light-mode) .whatsapp-card p,
 .site:not(.light-mode) .whatsapp-card small { color: #fff !important; }
-.site:not(.light-mode) .skill-card { background: #111a31 !important; }
+.site:not(.light-mode) .expertise .skill-card {
+  background: linear-gradient(145deg, #172441, #101a33) !important;
+}
+
+/* Keep the expertise section visually identical to WebCup in dark mode. */
+.site:not(.light-mode) .expertise {
+  background: radial-gradient(circle at 82% 24%, color-mix(in srgb, var(--primary) 40%, transparent), transparent 42%),
+              radial-gradient(circle at 14% 78%, color-mix(in srgb, var(--primary) 28%, transparent), transparent 38%),
+              linear-gradient(145deg, #0a1020 0%, #101a35 52%, #0a1020 100%) !important;
+  background-image: radial-gradient(circle at 82% 24%, color-mix(in srgb, var(--primary) 40%, transparent), transparent 42%),
+                    radial-gradient(circle at 14% 78%, color-mix(in srgb, var(--primary) 28%, transparent), transparent 38%),
+                    linear-gradient(145deg, #0a1020 0%, #101a35 52%, #0a1020 100%) !important;
+}
+
+.site:not(.light-mode) .expertise:before { display: none; }
