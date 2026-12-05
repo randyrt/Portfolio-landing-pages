@@ -55,7 +55,10 @@
 .site.light-mode .github-section .technology-row b,
 .site.light-mode .github-section .technology-row { color: #000 !important; }
 .site.light-mode .tech-marquee-item span,
-.site.light-mode .badges b { color: #000 !important; }
+.site.light-mode .badges b,
+.site.light-mode .skill-details b,
+.site.light-mode .skill-details li > span { color: #000 !important; }
+.site.light-mode .skill-details li { border-color: #8290bd55 !important; }
 .site.light-mode .github-section .github-tech { border-color: #8290bd55; }
 .site.light-mode .github-section .technology-row>div { background: #dce5f5; }
 .site.light-mode .github-section .github-caption { color: #526078; }
