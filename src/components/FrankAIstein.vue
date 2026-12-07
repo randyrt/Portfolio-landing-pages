@@ -72,13 +72,13 @@ RÈGLES : réponds précisément à la question et ne fabrique jamais une inform
 const localAnswers = [
   { words: ['bonjour', 'salut', 'hello', 'coucou'], answer: 'Bonjour 👋 Je suis FrankAIstein. Je peux vous parler du parcours, des compétences, des projets ou des moyens de contacter Randy.' },
   { words: ['contact', 'email', 'contacter', 'joindre'], answer: 'Vous pouvez contacter Randy via la section Contact ou par email : randytsiory@gmail.com 📩' },
-  { words: ['compétence', 'technologie', 'stack', 'techno'], answer: 'Randy travaille notamment avec PHP, Python, FastAPI, Vue.js, React.js, TypeScript, Laravel, Symfony, Node.js, Redis, Kafka, ElasticSearch, Docker, Kubernetes, Terraform, Linux et MySQL.' },
+  { words: ['compétence', 'technologie', 'stack', 'techno'], answer: 'Randy travaille notamment avec JavaScript, Vue.js, React.js, TypeScript, PHP, Symfony, Laravel, Spring Boot, Python (FastAPI), Rust, MySQL, PostgreSQL, MongoDB, Redis, Kafka, ElasticSearch, Docker, Kubernetes, Terraform, Linux, VS Code, Kiro, et les technologies d\'IA comme LLM, RAG, n8n et Hermes.' },
   { words: ['projet', 'réalisation', 'portfolio'], answer: 'Ses projets phares sont FID-CONNECT, ECHO WEBLINE, INFI-SWAP, PETSFOLLOW PRO, E-LEARNING et AFR-FAN. Demandez-moi le détail d’un projet !' },
 ]
 const localAnswersEn = [
   { words: ['hello', 'hi', 'hey'], answer: 'Hello 👋 I’m FrankAIstein. I can tell you about Randy’s background, skills, projects or how to contact him.' },
   { words: ['contact', 'email', 'reach'], answer: 'You can contact Randy through the Contact section or by email: randytsiory@gmail.com 📩' },
-  { words: ['skill', 'technology', 'stack'], answer: 'Randy works with PHP, Python, FastAPI, Vue.js, React.js, TypeScript, Laravel, Symfony, Node.js, Redis, Kafka, ElasticSearch, Docker, Kubernetes, Terraform, Linux and MySQL.' },
+  { words: ['skill', 'technology', 'stack'], answer: 'Randy works with JavaScript, Vue.js, React.js, TypeScript, PHP, Symfony, Laravel, Spring Boot, Python (FastAPI), Rust, MySQL, PostgreSQL, MongoDB, Redis, Kafka, ElasticSearch, Docker, Kubernetes, Terraform, Linux, VS Code, Kiro, and AI technologies like LLM, RAG, n8n and Hermes.' },
   { words: ['project', 'portfolio'], answer: 'His main projects include FID-CONNECT, ECHO WEBLINE, INFI-SWAP, PETSFOLLOW PRO, E-LEARNING and AFR-FAN. Ask me for details!' },
 ]
 
