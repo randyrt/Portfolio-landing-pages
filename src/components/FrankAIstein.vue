@@ -40,7 +40,14 @@ const portfolioContext = `Tu es FrankAIstein, l'assistant intelligent du portfol
 
 IDENTITÉ DE RANDY : Randy Andriantsiory est un Software Engineer et ingénieur DevOps basé à Madagascar, à Tananarive. Il a plus de 5 années d'expérience et plus de 15 projets réalisés en production. Il conçoit des applications web et mobiles modernes, rapides, maintenables et scalables. Il travaille de l'UX/UI et de l'architecture jusqu'aux APIs, bases de données, tests, CI/CD et déploiement.
 
-STACK TECHNIQUE : PHP, Python, Laravel, Symfony, FastAPI, JavaScript, Vue.js 3, React.js, Nuxt.js, TypeScript, Node.js, REST APIs, WebSockets, MySQL, MariaDB, PostgreSQL, Redis, Kafka, ElasticSearch, Docker, Docker Compose, Kubernetes, Terraform, Linux, GitHub, GitHub Actions, TailwindCSS et IONIC/Capacitor.
+STACK TECHNIQUE :
+- Frontend : JavaScript, Vue.js 3, React.js, TypeScript, Tailwind CSS, WordPress, Nuxt.js, IONIC/Capacitor
+- Backend : PHP, Symfony, Laravel, Spring Boot, Python (FastAPI), Rust, Node.js, REST APIs, WebSockets
+- Bases de données : MySQL, MariaDB, MongoDB, PostgreSQL, SQL Server
+- DevOps & Infrastructure : Docker, Docker Compose, Kubernetes, CI/CD, GitHub Actions, Linux, Terraform
+- Outils & Middleware : VS Code, Kiro, GitHub, Postman, Redis, Kafka, RabbitMQ, ElasticSearch
+- Sécurité & Serveurs : SSL/TLS, SSH, Nginx, Apache, OVH, AWS
+- IA & Automatisation : LLM & RAG (modèles d'intelligence artificielle avec recherche augmentée), API/MCP (connexion sécurisée entre applications et agents IA), Hermes (agents IA autonomes), n8n (automatisation de workflows), agents Discord/WhatsApp/Microsoft Teams, Chatbots IA
 
 PROJETS DU PORTFOLIO :
 - FID-CONNECT : plateforme SaaS de gestion comptable, fiscale et administrative pour des entreprises belges. Vue.js, Laravel, MySQL/MariaDB, TailwindCSS, Redis et Docker.
